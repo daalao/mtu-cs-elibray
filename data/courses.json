@@ -1,0 +1,263 @@
+{
+  "meta": {
+    "institution": "Mountain Top University",
+    "programme": "B.Sc. Computer Science",
+    "status": "draft",
+    "note": "Draft course list. Codes and titles follow a typical Computer Science structure and must be checked against the official MTU curriculum before final use. Every textbook listed is free to read legally, either openly licensed or published free by its authors."
+  },
+  "courses": [
+    {
+      "code": "CSC 101",
+      "title": "Introduction to Computer Science",
+      "level": 100,
+      "book": {
+        "title": "Blown to Bits: Your Life, Liberty, and Happiness After the Digital Explosion",
+        "authors": "Hal Abelson, Ken Ledeen, Harry Lewis",
+        "url": "http://www.bitsbook.com/",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 102",
+      "title": "Introduction to Programming",
+      "level": 100,
+      "book": {
+        "title": "Think Python, 2nd Edition",
+        "authors": "Allen B. Downey",
+        "url": "https://greenteapress.com/wp/think-python-2e/",
+        "access": "open"
+      }
+    },
+    {
+      "code": "MTH 101",
+      "title": "Elementary Mathematics I",
+      "level": 100,
+      "book": {
+        "title": "Precalculus 2e",
+        "authors": "Jay Abramson and others (OpenStax)",
+        "url": "https://openstax.org/details/books/precalculus-2e",
+        "access": "open"
+      }
+    },
+    {
+      "code": "MTH 102",
+      "title": "Elementary Mathematics II",
+      "level": 100,
+      "book": {
+        "title": "Calculus Volume 1",
+        "authors": "Gilbert Strang, Edwin Herman (OpenStax)",
+        "url": "https://openstax.org/details/books/calculus-volume-1",
+        "access": "open"
+      }
+    },
+    {
+      "code": "STA 111",
+      "title": "Descriptive Statistics",
+      "level": 100,
+      "book": {
+        "title": "Introductory Statistics 2e",
+        "authors": "Barbara Illowsky, Susan Dean (OpenStax)",
+        "url": "https://openstax.org/details/books/introductory-statistics-2e",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 201",
+      "title": "Object-Oriented Programming",
+      "level": 200,
+      "book": {
+        "title": "Think Java, 2nd Edition",
+        "authors": "Allen B. Downey, Chris Mayfield",
+        "url": "https://greenteapress.com/wp/think-java-2e/",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 202",
+      "title": "Data Structures",
+      "level": 200,
+      "book": {
+        "title": "Open Data Structures",
+        "authors": "Pat Morin",
+        "url": "https://opendatastructures.org/",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 203",
+      "title": "Discrete Structures",
+      "level": 200,
+      "book": {
+        "title": "Mathematics for Computer Science",
+        "authors": "Eric Lehman, F. Thomson Leighton, Albert R. Meyer",
+        "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 204",
+      "title": "Computer Architecture and Organisation",
+      "level": 200,
+      "book": {
+        "title": "The Elements of Computing Systems",
+        "authors": "Noam Nisan, Shimon Schocken",
+        "url": "https://www.nand2tetris.org/",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 205",
+      "title": "Web Development",
+      "level": 200,
+      "book": {
+        "title": "Eloquent JavaScript, 4th Edition",
+        "authors": "Marijn Haverbeke",
+        "url": "https://eloquentjavascript.net/",
+        "access": "open"
+      }
+    },
+    {
+      "code": "MTH 201",
+      "title": "Linear Algebra",
+      "level": 200,
+      "book": {
+        "title": "Linear Algebra",
+        "authors": "Jim Hefferon",
+        "url": "https://hefferon.net/linearalgebra/",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 301",
+      "title": "Design and Analysis of Algorithms",
+      "level": 300,
+      "book": {
+        "title": "Algorithms",
+        "authors": "Jeff Erickson",
+        "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 302",
+      "title": "Operating Systems",
+      "level": 300,
+      "book": {
+        "title": "Operating Systems: Three Easy Pieces",
+        "authors": "Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau",
+        "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 303",
+      "title": "Database Systems",
+      "level": 300,
+      "book": {
+        "title": "Database Design, 2nd Edition",
+        "authors": "Adrienne Watt, Nelson Eng",
+        "url": "https://opentextbc.ca/dbdesign01/",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 304",
+      "title": "Computer Networks",
+      "level": 300,
+      "book": {
+        "title": "Computer Networks: A Systems Approach",
+        "authors": "Larry L. Peterson, Bruce S. Davie",
+        "url": "https://book.systemsapproach.org/",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 305",
+      "title": "Software Engineering",
+      "level": 300,
+      "book": {
+        "title": "Software Engineering at Google",
+        "authors": "Titus Winters, Tom Manshreck, Hyrum Wright",
+        "url": "https://abseil.io/resources/swe-book",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 306",
+      "title": "Theory of Computation",
+      "level": 300,
+      "book": {
+        "title": "Foundations of Computation",
+        "authors": "Carol Critchlow, David Eck",
+        "url": "https://math.hws.edu/FoundationsOfComputation/",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 307",
+      "title": "Probability for Computer Science",
+      "level": 300,
+      "book": {
+        "title": "Introduction to Probability",
+        "authors": "Charles M. Grinstead, J. Laurie Snell",
+        "url": "https://math.dartmouth.edu/~prob/prob/prob.pdf",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 401",
+      "title": "Artificial Intelligence",
+      "level": 400,
+      "book": {
+        "title": "Artificial Intelligence: Foundations of Computational Agents",
+        "authors": "David L. Poole, Alan K. Mackworth",
+        "url": "https://artint.info/",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 402",
+      "title": "Machine Learning",
+      "level": 400,
+      "book": {
+        "title": "Dive into Deep Learning",
+        "authors": "Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola",
+        "url": "https://d2l.ai/",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 403",
+      "title": "Computer Security",
+      "level": 400,
+      "book": {
+        "title": "Security Engineering",
+        "authors": "Ross Anderson",
+        "url": "https://www.cl.cam.ac.uk/~rja14/book.html",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 404",
+      "title": "Compiler Construction",
+      "level": 400,
+      "book": {
+        "title": "Crafting Interpreters",
+        "authors": "Robert Nystrom",
+        "url": "https://craftinginterpreters.com/",
+        "access": "open"
+      }
+    },
+    {
+      "code": "CSC 405",
+      "title": "Distributed Systems",
+      "level": 400,
+      "book": {
+        "title": "Distributed Systems",
+        "authors": "Maarten van Steen, Andrew S. Tanenbaum",
+        "url": "https://www.distributed-systems.net/index.php/books/ds4/",
+        "access": "open"
+      }
+    }
+  ]
+}

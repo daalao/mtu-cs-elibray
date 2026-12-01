@@ -1,0 +1,160 @@
+/* Layout: one narrow reading column. Search first, results grouped by level. */
+:root {
+  --bg: #f5f6f2;
+  --surface: #ffffff;
+  --fg: #12203a;
+  --muted: #4b586e;
+  --line: #d5dacf;
+  --accent: #e8a33d;
+  --accent-ink: #12203a;
+  --link: #11636c;
+  --focus: #11636c;
+  --font-head: "Space Grotesk", "Segoe UI", Arial, sans-serif;
+  --font-body: "Inter", "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1a2e;
+    --surface: #17263f;
+    --fg: #e8ecf3;
+    --muted: #a9b4c7;
+    --line: #2a3b58;
+    --link: #62c6cf;
+    --focus: #62c6cf;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1a2e;
+  --surface: #17263f;
+  --fg: #e8ecf3;
+  --muted: #a9b4c7;
+  --line: #2a3b58;
+  --link: #62c6cf;
+  --focus: #62c6cf;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+}
+.wrap {
+  max-width: 920px;
+  margin: 0 auto;
+  padding-block: 40px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+header { margin-bottom: 28px; }
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+h1 {
+  margin: 0 0 8px;
+  font-family: var(--font-head);
+  font-size: clamp(28px, 5vw, 40px);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.lead { margin: 0; max-width: 62ch; color: var(--muted); }
+
+.search { margin-top: 24px; }
+.search label { display: block; margin-bottom: 6px; font-weight: 600; font-size: 14px; }
+.search input {
+  width: 100%;
+  padding: 14px 16px;
+  font: inherit;
+  font-size: 18px;
+  color: var(--fg);
+  background: var(--surface);
+  border: 2px solid var(--line);
+  border-radius: 10px;
+}
+.search input:focus-visible,
+.chip:focus-visible,
+.open:focus-visible,
+a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.search input:focus-visible { border-color: var(--focus); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; padding: 0; list-style: none; }
+.chip {
+  padding: 8px 14px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--fg);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.chip[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+.status { margin: 18px 0 0; min-height: 1.5em; color: var(--muted); font-size: 14px; }
+
+.draft {
+  margin: 16px 0 0;
+  padding: 10px 14px;
+  font-size: 14px;
+  border-left: 4px solid var(--accent);
+  background: var(--surface);
+  color: var(--muted);
+}
+
+section.level { margin-top: 32px; }
+section.level h2 {
+  margin: 0 0 4px;
+  padding-bottom: 8px;
+  font-family: var(--font-head);
+  font-size: 22px;
+  border-bottom: 2px solid var(--fg);
+}
+.course {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px 24px;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.course .info { min-width: 0; }
+.code { font-family: var(--font-head); font-weight: 700; font-size: 14px; letter-spacing: 0.04em; color: var(--muted); }
+.course h3 { margin: 2px 0 6px; font-family: var(--font-head); font-size: 19px; line-height: 1.25; }
+.book { margin: 0; font-size: 15px; }
+.book .t { font-weight: 600; }
+.book .a { color: var(--muted); }
+.open {
+  display: inline-block;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  color: var(--accent-ink);
+  background: var(--accent);
+  border-radius: 8px;
+}
+.open:hover { filter: brightness(0.95); }
+.empty { margin-top: 32px; padding: 24px; background: var(--surface); border: 1px dashed var(--line); border-radius: 10px; }
+.empty p { margin: 0; }
+footer { margin-top: 40px; font-size: 13px; color: var(--muted); }
+footer a { color: var(--link); }
+
+@media (max-width: 560px) {
+  .course { grid-template-columns: minmax(0, 1fr); }
+  .open { justify-self: start; }
+}
